@@ -1,0 +1,35 @@
+{
+  "_comment": "canonical_variants: maps raw Periodicity column values (from the CSV) to a canonical category, for normalization during ingestion. title_modifier_words: words that indicate periodicity when they appear INSIDE a title's text itself (English + common transliterated Hindi/Indian-language equivalents) -- used to catch 'add periodicity word to existing title' tricks.",
+  "canonical_variants": {
+    "daily": "daily",
+    "daily evening": "daily",
+    "daily (monday to saturday)": "daily",
+    "daily (monday to friday)": "daily",
+    "daily (sunday to friday)": "daily",
+    "weekly": "weekly",
+    "weekly (monday to friday)": "weekly",
+    "twice a week": "weekly",
+    "thrice a week": "weekly",
+    "fortnightly": "fortnightly",
+    "monthly": "monthly",
+    "four monthly": "monthly",
+    "thrice in a month": "monthly",
+    "ten days in a month": "monthly",
+    "bimonthly (once in two months)": "bimonthly",
+    "quarterly": "quarterly",
+    "half yearly": "half_yearly",
+    "bi-annual": "half_yearly",
+    "annual": "annual",
+    "thrice in a year": "annual",
+    "once in 19 days": "other",
+    "other": "other",
+    "": "unspecified"
+  },
+  "title_modifier_words": [
+    "DAILY", "WEEKLY", "FORTNIGHTLY", "MONTHLY", "QUARTERLY", "ANNUAL",
+    "ANNUALLY", "YEARLY", "BIMONTHLY", "BIANNUAL", "EVENING", "MORNING",
+    "WEEKEND", "SEMI-WEEKLY", "SEMI WEEKLY",
+    "DAINIK", "SAPTAHIK", "PAKSHIK", "MASIK", "VARSHIK", "TRIMASIK",
+    "PRATIDIN", "ROZANA", "HAFTAWAR", "MAHAVAR"
+  ]
+}

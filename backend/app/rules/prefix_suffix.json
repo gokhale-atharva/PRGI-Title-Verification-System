@@ -1,0 +1,13 @@
+{
+  "_comment": "Derived from the actual top first/last words across all 132,781 titles in PRGI_Registered_Titles.csv (CRIME excluded from prefixes -- it's already a hard reject via disallowed_words.json). Used to flag close-match candidates when a submitted title differs from an existing one only by one of these words.",
+  "prefixes": [
+    "THE", "NEWS", "RASHTRIYA", "PRAJA", "VOICE", "SATYA", "JAN", "YUVA",
+    "AAJ", "LOK", "PRADESH", "PUBLIC", "RAJASTHAN", "SHRI", "BHARAT", "AMAR",
+    "NEW", "SRI", "RASHTRA", "DAINIK"
+  ],
+  "suffixes": [
+    "TIMES", "NEWS", "EXPRESS", "SAMACHAR", "SANDESH", "TODAY", "INDIA",
+    "DARPAN", "PATRIKA", "VANI", "BHARAT", "DARSHAN", "BULLETIN", "MAIL",
+    "VARTA", "AWAZ", "KHABAR", "REPORTER", "VOICE", "POST"
+  ]
+}

@@ -1,0 +1,20 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: prgi
+      POSTGRES_PASSWORD: prgi
+      POSTGRES_DB: prgi_titles
+    ports:
+      - "5432:5432"
+    volumes:
+      - prgi_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U prgi -d prgi_titles"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  prgi_pgdata:

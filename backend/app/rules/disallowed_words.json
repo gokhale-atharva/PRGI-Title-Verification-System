@@ -1,0 +1,28 @@
+{
+  "_comment": "Seed list from the PS examples plus common PRGI-sensitive terms. Replace/extend with the official PRGI disallowed-words list when available.",
+  "words": [
+    "POLICE",
+    "CRIME",
+    "CORRUPTION",
+    "CBI",
+    "CID",
+    "ARMY",
+    "NAVY",
+    "AIR FORCE",
+    "PARAMILITARY",
+    "BSF",
+    "RAW",
+    "INTELLIGENCE BUREAU",
+    "VIGILANCE",
+    "JUDICIARY",
+    "SUPREME COURT",
+    "HIGH COURT",
+    "PARLIAMENT",
+    "TERRORIST",
+    "TERRORISM",
+    "NAXAL",
+    "SCAM",
+    "FRAUD",
+    "ENCOUNTER"
+  ]
+}
